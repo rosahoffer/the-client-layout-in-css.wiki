@@ -53,6 +53,21 @@ Zie mijn breakdown schets in de bijlage hieronder:
 
 ***
 
+* Voor het integreren heb ik voor elke lay-out een commit message ingevoerd in GitHub.
+* De commits voor elke lay-out heb ik gepusht naar GitHub
+* Ik heb voor de basic grid lay-outs gebruik gemaakt van grid-template-areas. Dit was voor lay-out 1 nog een beetje lastig, maar daarna ging het een stuk makkelijker. Dit was een kwestie van puzzelen.
+* Voor de advanced lay-outs ben ik niet verder gekomen dan lay-out 2. Dit was voor mij te lastig!
+
+Zie hieronder de link naar mijn lay-outs:
+
+https://rosahoffer.github.io/the-client-layout-in-css/
+
+
 ### Testen
 
 ***
+
+* Voor het testen heb ik mijn repository geopend via de directe link om te kijken of alles werkt.
+* Ik heb mijn repository even geïmplementeerd met mijn klasgenoot Ralph.
+* Alle layouts die ik heb gemaakt werkten goed in de browser.
+
