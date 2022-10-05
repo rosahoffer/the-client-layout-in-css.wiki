@@ -24,6 +24,31 @@ Zie mijn breakdown schets in de bijlage hieronder:
 
 ***
 
+* Ik heb het grid definieert met de volgende CSS:
+
+1. _grid-template-collums_
+1. _grid-template-rows_
+1. _grid-template-areas_
+
+* In mijn document heb ik het grid toepast met grid-area, voor deze elementen.
+
+      header{
+        grid-area: kaas;
+      }
+
+      nav{
+        grid-area: worst;
+      }
+
+      main{
+        grid-area: ham;
+      }
+
+      footer{
+        grid-area: ei;
+      }
+
+
 ### Integreren
 
 ***
